@@ -16,7 +16,10 @@ const { eyebrow, title, lead, as: Tag = 'h2', align = 'start', id } = Astro.prop
 const hasActions = Astro.slots.has('actions');
 ---
 
-<header class:list={['section-header', `section-header--${align}`, hasActions && 'section-header--with-actions']}>
+<header
+  class:list={['section-header', `section-header--${align}`, hasActions && 'section-header--with-actions']}
+  data-reveal-children
+>
   <div class="section-header__text">
     {eyebrow && <p class="eyebrow">{eyebrow}</p>}
     <Tag id={id} class="section-header__title">{title}</Tag>

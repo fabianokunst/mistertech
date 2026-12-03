@@ -15,7 +15,7 @@ const { imagens } = Astro.props;
 const total = imagens.length;
 ---
 
-<div class="gallery" data-gallery>
+<div class="gallery" data-gallery data-reveal="scale">
   <div class="gallery__stage">
     <div class="gallery__track" data-gallery-track tabindex="0" role="region" aria-label="Fotos do produto">
       {

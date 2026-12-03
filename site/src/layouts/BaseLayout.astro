@@ -44,6 +44,19 @@ const preload = pesos.find((p) => p.peso === '500')?.src;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    <!-- Liga as animações de entrada (src/scripts/reveal.ts). Sem JS, sem suporte ou com "reduzir
+         movimento", nada fica escondido; se o script não carregar em 3 s, tudo aparece. -->
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        if (!('IntersectionObserver' in window) || !d.animate) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        d.classList.add('reveal-on');
+        setTimeout(function () {
+          if (!window.__mtReveal) d.classList.remove('reveal-on');
+        }, 3000);
+      })();
+    </script>
     {preload && <link rel="preload" href={preload} as="font" type="font/woff2" crossorigin />}
     {fontFace && <style is:inline set:html={fontFace} />}
     <Seo {...seo} />
@@ -59,6 +72,10 @@ const preload = pesos.find((p) => p.peso === '500')?.src;
     <CookieConsent />
   </body>
 </html>
+
+<script>
+  import '../scripts/reveal';
+</script>
 
 <style>
   main:focus {

@@ -155,6 +155,16 @@ hr {
   }
 }
 
+/* ---------- Animações de entrada ----------
+   [data-reveal] (ou cada filho de [data-reveal-children]) fica invisível até entrar na
+   tela; src/scripts/reveal.ts faz a animação. A classe .reveal-on só é ligada pelo
+   BaseLayout quando há JavaScript e o visitante não pediu menos movimento. */
+@media screen {
+  .reveal-on :is([data-reveal], [data-reveal-children] > *):not(.is-revealed) {
+    opacity: 0;
+  }
+}
+
 /* ---------- Utilitários de layout ---------- */
 .container {
   width: 100%;

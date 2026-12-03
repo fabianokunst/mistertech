@@ -152,6 +152,7 @@
   /* ---------- Movimento ---------- */
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1); /* animações de entrada */
   --duration-fast: 150ms;
   --duration-base: 240ms;
   --duration-slow: 420ms;

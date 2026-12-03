@@ -29,7 +29,7 @@ const filtros = [
 ---
 
 <div class="catalog" data-catalog>
-  <div class="catalog__toolbar">
+  <div class="catalog__toolbar" data-reveal="fade">
     <nav aria-label="Categorias">
       <ul role="list" class="catalog__filters">
         {
@@ -55,7 +55,7 @@ const filtros = [
     {produtos.length} {produtos.length === 1 ? 'produto' : 'produtos'}
   </p>
 
-  <ul role="list" class="catalog__grid">
+  <ul role="list" class="catalog__grid" data-reveal-children>
     {
       produtos.map((p, i) => (
         <li>

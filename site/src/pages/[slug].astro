@@ -146,7 +146,7 @@ if (props.tipo === 'produto') {
               <div class="product">
                 <ProductGallery imagens={d.imagens} />
 
-                <div class="product__info">
+                <div class="product__info" data-reveal-children>
                   <a href={url(`/${cat.slug}/`)} class="product__cat">
                     <Icon name={cat.icone} size={16} />
                     {cat.nome}
@@ -195,7 +195,7 @@ if (props.tipo === 'produto') {
           </section>
 
           <section class="section section--subtle">
-            <div class="container details">
+            <div class="container details" data-reveal-children>
               <div class="details__main">
                 <h2 class="details__title">Sobre o produto</h2>
                 <div class="prose">
@@ -266,7 +266,7 @@ if (props.tipo === 'produto') {
                   Ver todos <Icon name="arrow-right" size={18} />
                 </a>
               </SectionHeader>
-              <ul role="list" class="grid-auto related">
+              <ul role="list" class="grid-auto related" data-reveal-children>
                 {relacionados(produto, todos).map((p) => (
                   <li>
                     <ProductCard produto={p} />

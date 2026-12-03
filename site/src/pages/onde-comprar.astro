@@ -28,7 +28,7 @@ const paraEmpresas = lojas.filter((l) => l.publico === 'Para empresas');
     <div class="container stack" style="--stack-gap: var(--space-16)">
       <div>
         <SectionHeader title="Para você" lead="Compre online ou visite uma loja física." />
-        <ul role="list" class="grid-auto stores">
+        <ul role="list" class="grid-auto stores" data-reveal-children>
           {
             paraVoce.map((l) => (
               <li>
@@ -41,7 +41,7 @@ const paraEmpresas = lojas.filter((l) => l.publico === 'Para empresas');
 
       <div>
         <SectionHeader title="Para empresas" lead="Canais com atendimento dedicado para compras corporativas." />
-        <ul role="list" class="grid-auto stores">
+        <ul role="list" class="grid-auto stores" data-reveal-children>
           {
             paraEmpresas.map((l) => (
               <li>
@@ -62,7 +62,7 @@ const paraEmpresas = lojas.filter((l) => l.publico === 'Para empresas');
   <section class="section section--subtle">
     <div class="container">
       <SectionHeader title="Como funciona" align="center" />
-      <ul role="list" class="how">
+      <ul role="list" class="how" data-reveal-children>
         <li>
           <Feature icon="map-pin" title="Lojas físicas">
             Para encontrar a loja mais próxima, use o link “Nossas lojas” no site da iPlace ou da taQi.

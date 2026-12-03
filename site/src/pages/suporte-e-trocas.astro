@@ -48,7 +48,7 @@ const jsonLd = {
 
   <section class="section section--tight">
     <div class="container">
-      <ul role="list" class="shortcuts">
+      <ul role="list" class="shortcuts" data-reveal-children>
         {
           atalhos.map((a) => (
             <li>
@@ -71,7 +71,7 @@ const jsonLd = {
 
   <section class="section faq" aria-labelledby="faq-titulo">
     <div class="container faq__grid">
-      <aside class="faq__nav">
+      <aside class="faq__nav" data-reveal>
         <h2 id="faq-titulo" class="faq__heading">Dúvidas frequentes</h2>
         <nav aria-label="Assuntos">
           <ul role="list">
@@ -92,7 +92,7 @@ const jsonLd = {
       <div class="faq__groups">
         {
           faq.map((g) => (
-            <section id={g.id} class="faq__group" aria-labelledby={`${g.id}-titulo`}>
+            <section id={g.id} class="faq__group" aria-labelledby={`${g.id}-titulo`} data-reveal>
               <h3 id={`${g.id}-titulo`} class="eyebrow faq__group-title">
                 {g.titulo}
               </h3>
