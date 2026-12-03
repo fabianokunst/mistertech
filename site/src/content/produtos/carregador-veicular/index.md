@@ -4,7 +4,7 @@ idWordpress: 2938
 nome: Carregador Veicular
 nomeCompleto: Carregador Veicular Mistertech, 2 saídas
 categoria: carregadores
-ordem: 6
+ordem: 10
 resumo: Duas saídas com carregamento rápido para o carro — USB-C Power Delivery e USB-A Quick Charge — com proteção contra sobrecarga.
 destaques: [20 W, USB-C Power Delivery, USB-A Quick Charge, Entrada 12–24 V]
 selos: [anatel]

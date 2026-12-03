@@ -4,7 +4,7 @@ idWordpress: 2943
 nome: Cabo USB-A para USB-C
 nomeCompleto: Cabo USB-A para USB-C, 1,5 metros, Mistertech, Preto
 categoria: cabos
-ordem: 2
+ordem: 3
 resumo: Cabo trançado de 1,5 m para carregar e transferir dados de aparelhos USB-C a partir de uma porta USB-A.
 destaques: ['1,5 m', Até 3 A, 480 Mbps, Revestimento trançado]
 codigo: '223497'

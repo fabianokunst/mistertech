@@ -4,7 +4,7 @@ idWordpress: 2922
 nome: Kit de Viagem Lightning
 nomeCompleto: Kit de Viagem Lightning, Mistertech, Branco
 categoria: kit-de-viagem
-ordem: 7
+ordem: 11
 destaque: true
 resumo: Carregador de 30 W, cabo USB-C para Lightning certificado MFi e estojo rígido para levar tudo junto.
 destaques: [30 W, Cabo MFi, Estojo rígido, Power Delivery]

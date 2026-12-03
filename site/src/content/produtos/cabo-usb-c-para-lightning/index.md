@@ -4,7 +4,7 @@ idWordpress: 2941
 nome: Cabo USB-C para Lightning
 nomeCompleto: Cabo USB-C para Lightning, 1,5 metros, Mistertech, Branco
 categoria: cabos
-ordem: 3
+ordem: 5
 destaque: true
 resumo: Cabo trançado de 1,5 m com chip certificado MFi para carregar iPhone, iPad, iPod e AirPods com segurança.
 destaques: ['1,5 m', Certificado MFi, Até 3 A, Revestimento trançado]

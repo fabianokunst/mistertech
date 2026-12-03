@@ -4,7 +4,7 @@ idWordpress: 492
 nome: Carregador de Parede 30 W
 nomeCompleto: Carregador de Parede Mistertech, Universal, USB-C/USB, 30 W
 categoria: carregadores
-ordem: 5
+ordem: 9
 destaque: true
 resumo: Carregador universal com saída USB-C Power Delivery e USB-A Quick Charge 3.0, com até 30 W de potência.
 destaques: [30 W, USB-C Power Delivery, USB-A Quick Charge 3.0, Bivolt]

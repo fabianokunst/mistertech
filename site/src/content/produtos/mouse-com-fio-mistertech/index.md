@@ -4,7 +4,7 @@ idWordpress: 2937
 nome: Mouse com Fio
 nomeCompleto: Mouse com fio Mistertech, Preto
 categoria: perifericos
-ordem: 9
+ordem: 13
 destaque: true
 resumo: Mouse ergonômico com clique silencioso, botões laterais e três níveis de DPI, até 3.600.
 destaques: [Até 3.600 DPI, Clique silencioso, Botões laterais, Plug and play]

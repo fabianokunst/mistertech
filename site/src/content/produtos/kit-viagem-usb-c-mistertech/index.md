@@ -4,7 +4,7 @@ idWordpress: 2948
 nome: Kit de Viagem USB-C
 nomeCompleto: Kit de Viagem USB-C, Mistertech, Preto
 categoria: kit-de-viagem
-ordem: 8
+ordem: 12
 resumo: Carregador de 30 W, cabo USB-C para USB-C e estojo rígido para levar tudo junto.
 destaques: [30 W, Cabo USB-C, Estojo rígido, Power Delivery]
 selos: [anatel]

@@ -4,7 +4,7 @@ idWordpress: 2945
 nome: Cabo USB-C para USB-C
 nomeCompleto: Cabo USB-C para USB-C, 1,5 metros, Mistertech, Preto
 categoria: cabos
-ordem: 4
+ordem: 7
 resumo: Cabo trançado de 1,5 m para carregar e transferir dados entre aparelhos e carregadores USB-C.
 destaques: ['1,5 m', Até 3 A, 480 Mbps, Revestimento trançado]
 codigo: '223498'

@@ -4,7 +4,7 @@ idWordpress: 2933
 nome: Teclado com Fio
 nomeCompleto: Teclado com fio Mistertech, Preto
 categoria: perifericos
-ordem: 10
+ordem: 14
 resumo: Teclado slim com teclas baixas e silenciosas, atalhos multimídia e elevação ergonômica.
 destaques: [Teclas silenciosas, Design slim, Atalhos multimídia, Plug and play]
 codigo: '222652'
