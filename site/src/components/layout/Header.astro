@@ -111,9 +111,8 @@ const isAtual = (href: string) => secao === href;
     position: sticky;
     top: 0;
     z-index: var(--z-header);
-    background: rgb(255 255 255 / 0.92);
-    backdrop-filter: saturate(1.4) blur(12px);
-    -webkit-backdrop-filter: saturate(1.4) blur(12px);
+    /* Fundo sólido: com transparência o banner aparecia por trás do menu (e nem todo navegador aplica o blur). */
+    background: var(--color-bg);
     border-bottom: 1px solid transparent;
     transition:
       border-color var(--duration-base) var(--ease-out),
