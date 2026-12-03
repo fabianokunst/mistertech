@@ -111,12 +111,21 @@ const isAtual = (href: string) => secao === href;
     position: sticky;
     top: 0;
     z-index: var(--z-header);
-    /* Fundo sólido: com transparência o banner aparecia por trás do menu (e nem todo navegador aplica o blur). */
-    background: var(--color-bg);
+    /* Vidro fosco: translúcido, com blur forte para o conteúdo de trás não poluir o menu. */
+    background: rgb(255 255 255 / 0.72);
+    backdrop-filter: saturate(1.8) blur(24px);
     border-bottom: 1px solid transparent;
     transition:
       border-color var(--duration-base) var(--ease-out),
       box-shadow var(--duration-base) var(--ease-out);
+  }
+
+  /* Safari < 18 só lê o -webkit-. Fica numa regra à parte porque, na mesma regra, o build mantém
+     só uma das duas: se sobrar o -webkit-, o Chrome (que não o lê) fica sem blur. */
+  @supports not (backdrop-filter: blur(1px)) {
+    .site-header {
+      -webkit-backdrop-filter: saturate(1.8) blur(24px);
+    }
   }
 
   .site-header.is-scrolled {
