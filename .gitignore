@@ -4,3 +4,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Fotos originais recebidas para cadastro (já processadas em site/src/content/produtos)
+/novos produtos para inserir/
