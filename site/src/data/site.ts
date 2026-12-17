@@ -36,8 +36,11 @@ export const site = {
      * o aviso de cookies volta a aparecer para todo mundo.
      */
     versao: 1,
-    atualizadaEm: '2026-10-30',
-    /** Encarregado pelo tratamento de dados (DPO) do Grupo Herval. Obrigatório pela LGPD (art. 41). */
+    atualizadaEm: '2026-12-17',
+    /**
+     * Encarregado pelo tratamento de dados (DPO) do Grupo Herval (LGPD, art. 41).
+     * Vazio: a política manda os pedidos sobre dados pessoais para `email` (acima).
+     */
     encarregado: { nome: '', email: '' },
   },
 } as const;

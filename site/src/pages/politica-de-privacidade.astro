@@ -13,9 +13,12 @@ import { site } from '../data/site';
 import { url } from '../lib/url';
 
 const { encarregado, atualizadaEm } = site.privacidade;
+/** Sem encarregado (DPO) informado, os pedidos sobre dados pessoais vão para o e-mail de contato. */
 const faltaEncarregado = !encarregado.nome || !encarregado.email;
 if (faltaEncarregado) {
-  console.warn('[politica-de-privacidade] Preencha site.privacidade.encarregado (nome e e-mail) em src/data/site.ts.');
+  console.warn(
+    `[politica-de-privacidade] Sem encarregado (DPO): a política indica ${site.email}. Preencha site.privacidade.encarregado em src/data/site.ts quando tiver nome e e-mail.`,
+  );
 }
 
 const data = new Date(`${atualizadaEm}T12:00:00`).toLocaleDateString('pt-BR', {
@@ -31,7 +34,7 @@ const indice = [
   { id: 'compartilhamento', titulo: 'Com quem compartilhamos' },
   { id: 'prazos', titulo: 'Por quanto tempo guardamos' },
   { id: 'direitos', titulo: 'Seus direitos' },
-  { id: 'encarregado', titulo: 'Encarregado de dados' },
+  { id: 'encarregado', titulo: faltaEncarregado ? 'Contato sobre seus dados' : 'Encarregado de dados' },
   { id: 'alteracoes', titulo: 'Alterações' },
 ];
 
@@ -231,8 +234,8 @@ const cookies = [
               <strong>Escolha sobre cookies:</strong> 12 meses. Depois disso, ou se esta política mudar, perguntamos de novo.
             </li>
             <li>
-              <strong>Dados do SAP Emarsys:</strong> enquanto o consentimento valer. Para apagar o que já foi coletado, fale
-              com o encarregado.
+              <strong>Dados do SAP Emarsys:</strong> enquanto o consentimento valer. Para apagar o que já foi coletado,{' '}
+              {faltaEncarregado ? 'escreva para o contato indicado abaixo' : 'fale com o encarregado'}.
             </li>
             <li><strong>Registros de acesso:</strong> 6 meses, como exige o Marco Civil da Internet.</li>
           </ul>
@@ -250,7 +253,8 @@ const cookies = [
             <li>Revogação do consentimento e oposição a tratamentos feitos sem ele.</li>
           </ul>
           <p class="text">
-            Para isso, escreva para o encarregado (abaixo). Você também pode reclamar na{' '}
+            Para isso, escreva para {faltaEncarregado ? 'o contato indicado abaixo' : 'o encarregado (abaixo)'}. Você também
+            pode reclamar na{' '}
             <a href="https://www.gov.br/anpd" target="_blank" rel="noopener"
               >Autoridade Nacional de Proteção de Dados (ANPD)<span class="visually-hidden"> (abre em nova aba)</span></a
             >.
@@ -258,23 +262,29 @@ const cookies = [
         </section>
 
         <section id="encarregado" class="policy__section">
-          <h2>Encarregado de dados</h2>
           {
             faltaEncarregado ? (
-              <Notice variant="accent" title="Preencher antes de publicar">
-                Nome e e-mail do encarregado (DPO) do {site.grupo.nome}: <code>site.privacidade.encarregado</code> em{' '}
-                <code>src/data/site.ts</code>.
-              </Notice>
+              <>
+                <h2>Contato sobre seus dados</h2>
+                <p class="text">
+                  Para tirar dúvidas sobre os seus dados pessoais ou exercer os seus direitos, escreva para{' '}
+                  <a href={`mailto:${site.email}?subject=${encodeURIComponent('Dados pessoais')}`}>{site.email}</a> com o
+                  assunto “Dados pessoais”.
+                </p>
+              </>
             ) : (
-              <p class="text">
-                Encarregado pelo tratamento de dados pessoais do {site.grupo.nome}: <strong>{encarregado.nome}</strong>,
-                pelo e-mail <a href={`mailto:${encarregado.email}`}>{encarregado.email}</a>.
-              </p>
+              <>
+                <h2>Encarregado de dados</h2>
+                <p class="text">
+                  Encarregado pelo tratamento de dados pessoais do {site.grupo.nome}: <strong>{encarregado.nome}</strong>,
+                  pelo e-mail <a href={`mailto:${encarregado.email}`}>{encarregado.email}</a>.
+                </p>
+                <p class="text">
+                  Dúvidas sobre produtos, trocas e garantia continuam no <a href={`mailto:${site.email}`}>{site.email}</a>.
+                </p>
+              </>
             )
           }
-          <p class="text">
-            Dúvidas sobre produtos, trocas e garantia continuam no <a href={`mailto:${site.email}`}>{site.email}</a>.
-          </p>
         </section>
 
         <section id="alteracoes" class="policy__section">
