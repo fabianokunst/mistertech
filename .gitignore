@@ -7,3 +7,5 @@ desktop.ini
 
 # Fotos originais recebidas para cadastro (já processadas em site/src/content/produtos)
 /novos produtos para inserir/
+.dist-nova/
+.dist-gerado.json

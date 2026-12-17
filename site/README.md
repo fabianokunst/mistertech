@@ -11,9 +11,23 @@ Site institucional e catálogo da Mistertech, feito em [Astro](https://astro.bui
 ```bash
 npm install
 npm run dev       # http://localhost:4321
-npm run build     # gera dist/
+npm run build     # atualiza dist/, que é o que vai para a Hostinger
 npm run check     # checagem de tipos
 ```
+
+## Publicar na Hostinger
+
+Não há integração com o GitHub: publicar é arrastar o **conteúdo** de `site/dist/` (não a pasta `dist` em si) para dentro da `public_html`.
+
+1. Rode `npm run build` em `site/`.
+2. Envie o conteúdo da `dist/` por um destes caminhos:
+   - **Gerenciador de Arquivos do hPanel:** arraste tudo; arquivos com o mesmo nome são substituídos. Use este sempre que mudar `.htaccess` ou `api/contato.php`.
+   - **Painel de atualização:** arraste tudo também. Por segurança ele recusa `.htaccess`, `.php` e a própria pasta; páginas, CSS, JS e imagens entram normalmente, com pré-visualização e desfazer.
+3. Enviar não apaga nada no servidor. Se uma página sair do site, apague a pasta dela na `public_html` (ou pela aba "Arquivos do site" do painel).
+
+**Coisas colocadas à mão na `dist/`** (como a pasta do painel, que fica fora do Git porque este repositório é público) não são apagadas nem alteradas pelo build. O `npm run build` gera o site em `.dist-nova/`, troca na `dist/` só os itens que o site gera (lista em `.dist-gerado.json`) e confere byte a byte que o resto ficou igual. Mesmo um `astro build` direto não esvazia mais a `dist/` (`emptyOutDir: false` no `astro.config.mjs`). Não apague a `dist/` à mão: a pasta do painel só existe nela. Se o arquivo do painel for editado no servidor, copie a mudança para a `dist/` também, senão o próximo envio pelo hPanel volta a versão antiga.
+
+**Primeira publicação:** hoje a `public_html` tem o WordPress. Faça um backup pelo hPanel e esvazie a `public_html` antes de enviar a `dist/`; senão os arquivos do WordPress (`index.php`, `wp-admin/`...) continuam no servidor misturados ao site novo.
 
 ## Estrutura
 

@@ -12,6 +12,11 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
 
+  // Nunca esvaziar a dist/: ela pode ter coisas colocadas à mão que vão para a
+  // Hostinger junto com o site. Quem limpa as páginas antigas, sem tocar no
+  // resto, é o `npm run build` (scripts/build.mjs).
+  vite: { build: { emptyOutDir: false } },
+
   integrations: [
     sitemap({
       filter: (page) => !foraDoSitemap.some((slug) => page.endsWith(`/${slug}/`)),
