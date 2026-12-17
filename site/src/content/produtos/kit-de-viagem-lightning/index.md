@@ -44,6 +44,9 @@ inclusos:
 dimensoes:
   Dimensões do estojo (A × L × P): 12 × 8,5 × 4,5 cm
   Peso: 135 g
+lojas:
+  iplace: https://www.iplace.com.br/kit-viagem-usb-c-mistertech-branco-mt4vlcb/223548
+  iplace-corp: https://www.iplacecorp.com.br/kit-viagem-usb-c-mistertech-branco-mt4vlcb-corp/223548
 ---
 
 Pensado para quem precisa carregar o celular em qualquer lugar: um kit compacto com o carregador de parede de 30 W, o cabo USB-C para Lightning e um estojo de EVA rígido com acabamento emborrachado que guarda tudo.

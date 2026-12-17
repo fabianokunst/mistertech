@@ -43,6 +43,9 @@ inclusos:
 dimensoes:
   Dimensões (A × L × P): 4 × 9 × 3 cm
   Peso: 63 g
+lojas:
+  iplace: https://www.iplace.com.br/carregador-de-parede-mistertech-universal-usb-c-usb-30w-preto-mt1a30w2p/222097
+  iplace-corp: https://www.iplacecorp.com.br/carregador-de-parede-mistertech-universal-usb-c-usb-30w-preto-mt1a30w2p-corp/222097
 ---
 
 Carregador de parede universal de 30 W com duas tecnologias de carregamento rápido: Power Delivery, na saída USB-C, e Quick Charge 3.0, na saída USB-A. O carregador Mistertech é homologado pela Anatel por meio dos órgãos certificadores — exija o selo holográfico.

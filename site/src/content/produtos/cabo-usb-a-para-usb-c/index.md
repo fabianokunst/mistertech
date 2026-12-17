@@ -31,6 +31,10 @@ inclusos:
 dimensoes:
   Comprimento: 1,5 m
   Peso: 30 g
+lojas:
+  iplace: https://www.iplace.com.br/cabo-usb-a-para-usb-c-mistertech-preto-223497/223497
+  taqi: https://www.taqi.com.br/cabo-usb-a-para-usb-c-mistertech/222882
+  iplace-corp: https://www.iplacecorp.com.br/cabo-usb-a-para-usb-c-mistertech-corp/222882
 ---
 
 O Cabo USB-A para USB-C da Mistertech é produzido com termoplástico (TPE) e revestido de poliéster trançado super-resistente. É perfeito para quem quer transferir arquivos e carregar o aparelho com um único cabo.

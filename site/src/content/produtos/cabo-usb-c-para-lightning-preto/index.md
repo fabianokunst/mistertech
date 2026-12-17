@@ -32,6 +32,9 @@ inclusos:
   - 1 manual do usuário
 dimensoes:
   Comprimento: 1,5 m
+lojas:
+  iplace: https://www.iplace.com.br/cabo-lightning-para-usb-c-preto-15-metros-mistertech/100069408
+  iplace-corp: https://www.iplacecorp.com.br/cabo-lightning-para-usb-c-preto-15-metros-mistertech-corp/100069408
 ---
 
 O Cabo USB-C para Lightning Mistertech na cor preta é feito de poliamida sintética trançada com revestimento de alumínio, o que dá mais resistência ao uso e ao desgaste sem perder a flexibilidade — fácil de enrolar e levar na bolsa.

@@ -32,6 +32,9 @@ inclusos:
   - 1 manual do usuário
 dimensoes:
   Comprimento: 1,5 m
+lojas:
+  iplace: https://www.iplace.com.br/cabo-lightning-para-usb-a-preto-1-5-metros-mistertech/100069410
+  iplace-corp: https://www.iplacecorp.com.br/cabo-lightning-para-usb-a-preto-1-5-metros-mistertech-corp/100069410
 ---
 
 O Cabo USB-A para Lightning Mistertech na cor preta é feito de poliamida sintética trançada com revestimento de alumínio, o que dá mais resistência ao uso e ao desgaste sem perder a flexibilidade — fácil de enrolar e levar na bolsa.

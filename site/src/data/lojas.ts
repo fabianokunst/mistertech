@@ -20,7 +20,7 @@ export const lojas: Loja[] = [
     nome: 'iPlace',
     publico: 'Para você',
     descricao: 'Revenda Apple Premium, com lojas físicas e loja online.',
-    url: 'https://www.iplace.com.br/searchresults?Ntt=mistertech&Rdm=463&searchType=simple&type=search',
+    url: 'https://www.iplace.com.br/search?Ntt=mistertech',
     logo: iplace,
   },
   {

@@ -32,6 +32,9 @@ inclusos:
 dimensoes:
   Comprimento: 1,5 m
   Peso: 30 g
+lojas:
+  iplace: https://www.iplace.com.br/cabo-usb-a-para-usb-c-mistertech-branco-223495/223495
+  iplace-corp: https://www.iplacecorp.com.br/cabo-usb-a-para-usb-c-mistertech-branco-223495-corp/223495
 ---
 
 O Cabo USB-A para Lightning da Mistertech é produzido com termoplástico (TPE) e revestido de poliéster trançado super-resistente. Tem chip homologado pela Apple, com certificação MFi, que gerencia a energia suportada pelo aparelho e monitora a bateria para evitar superaquecimento e sobrecarga — uma conexão mais segura e uma vida útil maior.

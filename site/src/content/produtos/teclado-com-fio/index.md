@@ -32,6 +32,10 @@ inclusos:
 dimensoes:
   Dimensões (A × L × P): 2,5 × 44,5 × 15,5 cm
   Peso: 520 g
+lojas:
+  iplace: https://www.iplace.com.br/teclado-com-fio-mistertech-222652-mt4tfio/222652
+  taqi: https://www.taqi.com.br/teclado-mistertech-com-fio-mistertech/222875
+  iplace-corp: https://www.iplacecorp.com.br/teclado-com-fio-mistertech-222652-mt4tfio-corp/222652
 ---
 
 O Teclado com fio Mistertech tem teclas baixas, confortáveis e silenciosas, elevação ergonômica, design slim, acabamento fosco e atalhos para multimídia e navegação.

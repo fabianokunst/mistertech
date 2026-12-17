@@ -35,6 +35,10 @@ inclusos:
 dimensoes:
   Dimensões (A × L × P): 4 × 6,5 × 11 cm
   Peso: 85 g
+lojas:
+  iplace: https://www.iplace.com.br/mouse-mistertech-com-fio-mt4mfio-222651/222651
+  taqi: https://www.taqi.com.br/mouse-mistertech-com-fio-mt4mfio/222874
+  iplace-corp: https://www.iplacecorp.com.br/mouse-mistertech-com-fio-mt4mfio-222651-corp/222651
 ---
 
 O Mouse com fio Mistertech tem clique suave e silencioso, design ergonômico, botões laterais de navegação e três configurações de DPI, até 3.600.

@@ -31,6 +31,9 @@ inclusos:
   - 1 manual do usuário
 dimensoes:
   Comprimento: 1,5 m
+lojas:
+  iplace: https://www.iplace.com.br/cabo-usb-a-para-usb-c-branco-15-metros-mistertech/100071413
+  iplace-corp: https://www.iplacecorp.com.br/cabo-usb-a-para-usb-c-branco-15-metros-mistertech-corp/100071413
 ---
 
 O Cabo USB-A para USB-C Mistertech na cor branca é feito de poliamida sintética trançada com revestimento de alumínio, o que dá mais resistência ao uso e ao desgaste sem perder a flexibilidade — fácil de enrolar e levar na bolsa.
