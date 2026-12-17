@@ -16,9 +16,9 @@ const links = navegacao.filter((n) => n.href !== '/onde-comprar/');
 const isAtual = (href: string) => secao === href;
 ---
 
-<header class="site-header" data-header>
+<header class="site-header theme-dark" data-header>
   <div class="container site-header__bar">
-    <Logo height={26} />
+    <Logo variant="negativo" height={26} />
 
     <nav class="site-header__nav" aria-label="Principal">
       <ul role="list">
@@ -32,7 +32,15 @@ const isAtual = (href: string) => secao === href;
           ))
         }
       </ul>
-      <Button href="/onde-comprar/" size="sm" icon="store" iconPosition="start" data-track="menu">Onde comprar</Button>
+      <Button
+        href="/onde-comprar/"
+        size="sm"
+        variant={isAtual('/onde-comprar/') ? 'secondary' : 'outline'}
+        aria-current={isAtual('/onde-comprar/') ? 'page' : undefined}
+        data-track="menu"
+      >
+        Onde comprar
+      </Button>
     </nav>
 
     <button
@@ -111,8 +119,9 @@ const isAtual = (href: string) => secao === href;
     position: sticky;
     top: 0;
     z-index: var(--z-header);
-    /* Vidro fosco: translúcido, com blur forte para o conteúdo de trás não poluir o menu. */
-    background: rgb(255 255 255 / 0.72);
+    /* Preto translúcido com blur: o logo negativo (branco + amarelo) tem contraste máximo
+       e o conteúdo de trás não polui o menu. */
+    background: rgb(11 11 10 / 0.94);
     backdrop-filter: saturate(1.8) blur(24px);
     border-bottom: 1px solid transparent;
     transition:
@@ -130,7 +139,6 @@ const isAtual = (href: string) => secao === href;
 
   .site-header.is-scrolled {
     border-bottom-color: var(--color-border);
-    box-shadow: var(--shadow-xs);
   }
 
   .site-header__bar {
@@ -149,7 +157,7 @@ const isAtual = (href: string) => secao === href;
 
   .site-header__nav ul {
     display: flex;
-    gap: var(--space-1);
+    gap: var(--space-2);
   }
 
   .site-header__nav a:not(.btn) {
@@ -157,29 +165,27 @@ const isAtual = (href: string) => secao === href;
     display: inline-flex;
     padding: var(--space-2) var(--space-3);
     border-radius: var(--radius-sm);
-    font-weight: var(--weight-bold);
-    font-size: var(--text-sm);
+    font-size: 0.9375rem;
     color: var(--color-text-muted);
     text-decoration: none;
   }
 
   .site-header__nav a:not(.btn):hover {
     color: var(--color-text);
-    background: var(--color-bg-subtle);
   }
 
-  .site-header__nav a[aria-current='page'] {
+  .site-header__nav a:not(.btn)[aria-current='page'] {
     color: var(--color-text);
   }
 
-  .site-header__nav a[aria-current='page']::after {
+  .site-header__nav a:not(.btn)[aria-current='page']::after {
     content: '';
     position: absolute;
     left: var(--space-3);
     right: var(--space-3);
-    bottom: -2px;
-    height: 3px;
-    border-radius: 3px;
+    bottom: -4px;
+    height: 2px;
+    border-radius: 2px;
     background: var(--color-accent);
   }
 
@@ -195,7 +201,7 @@ const isAtual = (href: string) => secao === href;
   }
 
   .site-header__toggle:hover {
-    background: var(--color-bg-subtle);
+    background: rgb(255 255 255 / 0.08);
   }
 
   .site-header__toggle-close,
@@ -260,6 +266,19 @@ const isAtual = (href: string) => secao === href;
 
   :global(html.menu-aberto) {
     overflow: hidden;
+  }
+
+  /* backdrop-filter faz do cabeçalho o "teto" dos elementos fixos de dentro: com o menu aberto,
+     o blur sai para o painel ocupar a tela toda (e não só a altura do cabeçalho). */
+  :global(html.menu-aberto) .site-header {
+    background: var(--ink-950);
+    backdrop-filter: none;
+  }
+
+  @supports not (backdrop-filter: blur(1px)) {
+    :global(html.menu-aberto) .site-header {
+      -webkit-backdrop-filter: none;
+    }
   }
 
   @media (min-width: 900px) {

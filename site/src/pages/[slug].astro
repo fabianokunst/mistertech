@@ -104,7 +104,6 @@ if (props.tipo === 'produto') {
       <PageHeader
         title={props.categoria.nome}
         eyebrow="Acessórios"
-        icon={props.categoria.icone}
         lead={props.categoria.descricao}
         breadcrumbs={[{ label: 'Acessórios', href: '/acessorios/' }, { label: props.categoria.nome }]}
       />
@@ -262,7 +261,7 @@ if (props.tipo === 'produto') {
           <section class="section">
             <div class="container">
               <SectionHeader title="Veja também" eyebrow="Mais acessórios">
-                <a slot="actions" href={url('/acessorios/')} class="see-all">
+                <a slot="actions" href={url('/acessorios/')} class="link-arrow">
                   Ver todos <Icon name="arrow-right" size={18} />
                 </a>
               </SectionHeader>
@@ -331,13 +330,14 @@ if (props.tipo === 'produto') {
   }
 
   .product__title {
-    font-size: var(--text-4xl);
+    font-size: clamp(2.25rem, 1.6rem + 2.2vw, 3.25rem);
+    line-height: 1.04;
     margin-top: calc(var(--space-2) * -1);
   }
 
   .product__full {
     margin-top: calc(var(--space-3) * -1);
-    font-size: var(--text-sm);
+    font-size: 0.9375rem;
     color: var(--color-text-subtle);
   }
 
@@ -350,8 +350,9 @@ if (props.tipo === 'produto') {
   .product__assurances {
     display: grid;
     gap: var(--space-3);
-    font-size: var(--text-sm);
+    font-size: 0.9375rem;
     font-weight: var(--weight-bold);
+    color: var(--ink-700);
   }
 
   .product__assurances li {
@@ -361,13 +362,20 @@ if (props.tipo === 'produto') {
   }
 
   .product__assurances :global(.icon) {
-    color: var(--color-success);
+    flex-shrink: 0;
+    color: var(--color-text);
+  }
+
+  .product__assurances a {
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
   }
 
   .product__codes {
     display: flex;
     gap: var(--space-4);
-    font-size: var(--text-xs);
+    font-size: 0.8125rem;
     color: var(--color-text-subtle);
     font-variant-numeric: tabular-nums;
   }
@@ -392,12 +400,14 @@ if (props.tipo === 'produto') {
   }
 
   .details__title {
-    font-size: var(--text-2xl);
+    font-size: var(--text-3xl);
   }
 
   .details__block {
     display: grid;
     gap: var(--space-3);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border);
   }
 
   .details__block h3 {
@@ -415,15 +425,15 @@ if (props.tipo === 'produto') {
   }
 
   .card {
-    padding: var(--space-6);
-    border: 1px solid var(--color-border);
+    padding: var(--space-6) var(--space-8) var(--space-8);
     border-radius: var(--radius-lg);
-    background: var(--color-surface);
+    background: var(--color-surface-card);
   }
 
   .card__title {
     margin-bottom: var(--space-4);
-    font-size: var(--text-xl);
+    font-size: 1.3125rem;
+    letter-spacing: -0.02em;
   }
 
   .checklist {
@@ -438,8 +448,9 @@ if (props.tipo === 'produto') {
   }
 
   .checklist :global(.icon) {
+    flex-shrink: 0;
     margin-top: 3px;
-    color: var(--yellow-700);
+    color: var(--color-text);
   }
 
   .steps {
@@ -475,10 +486,4 @@ if (props.tipo === 'produto') {
     --grid-gap: var(--space-5);
   }
 
-  .see-all {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-2);
-    font-weight: var(--weight-bold);
-  }
 </style>

@@ -19,7 +19,6 @@ const paraEmpresas = lojas.filter((l) => l.publico === 'Para empresas');
 >
   <PageHeader
     title="Onde comprar"
-    icon="store"
     lead="Os produtos Mistertech estão nas lojas físicas e online dos nossos parceiros. Escolha a sua loja preferida e finalize a compra por lá."
     breadcrumbs={[{ label: 'Onde comprar' }]}
   />
@@ -61,7 +60,7 @@ const paraEmpresas = lojas.filter((l) => l.publico === 'Para empresas');
 
   <section class="section section--subtle">
     <div class="container">
-      <SectionHeader title="Como funciona" align="center" />
+      <SectionHeader eyebrow="Passo a passo" title="Como funciona" />
       <ul role="list" class="how" data-reveal-children>
         <li>
           <Feature icon="map-pin" title="Lojas físicas">
@@ -92,13 +91,13 @@ const paraEmpresas = lojas.filter((l) => l.publico === 'Para empresas');
 
 <style>
   .stores {
-    --grid-min: 260px;
+    --grid-min: 440px;
     --grid-gap: var(--space-5);
   }
 
   .how {
     display: grid;
-    gap: var(--space-8);
+    gap: var(--space-10) var(--space-8);
     grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
   }
 </style>

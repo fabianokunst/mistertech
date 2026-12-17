@@ -117,9 +117,8 @@ const total = imagens.length;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    background: #fff;
+    border-radius: var(--radius-xl);
+    background: var(--color-bg-stage);
   }
 
   .gallery__track::-webkit-scrollbar {
@@ -143,7 +142,8 @@ const total = imagens.length;
     width: 100%;
     height: 100%;
     object-fit: contain;
-    padding: clamp(var(--space-4), 4vw, var(--space-10));
+    padding: clamp(var(--space-4), 5vw, var(--space-12));
+    mix-blend-mode: multiply;
   }
 
   .gallery__arrow {
@@ -154,9 +154,9 @@ const total = imagens.length;
     place-items: center;
     width: 44px;
     height: 44px;
-    border: 1px solid var(--color-border);
+    border: 0;
     border-radius: var(--radius-pill);
-    background: rgb(255 255 255 / 0.92);
+    background: var(--ink-0);
     color: var(--color-text);
     box-shadow: var(--shadow-sm);
     opacity: 0;
@@ -191,19 +191,19 @@ const total = imagens.length;
 
   .gallery__thumbs {
     display: flex;
-    gap: var(--space-2);
+    gap: var(--space-3);
     overflow-x: auto;
     padding: 2px;
   }
 
   .gallery__thumb {
     flex: 0 0 auto;
-    width: 76px;
-    height: 76px;
-    padding: var(--space-1);
-    border: 2px solid var(--color-border);
-    border-radius: var(--radius-md);
-    background: #fff;
+    width: 88px;
+    height: 88px;
+    padding: var(--space-2);
+    border: 2px solid transparent;
+    border-radius: 14px;
+    background: var(--color-bg-stage);
     transition: border-color var(--duration-fast) var(--ease-out);
   }
 
@@ -211,10 +211,11 @@ const total = imagens.length;
     width: 100%;
     height: 100%;
     object-fit: contain;
+    mix-blend-mode: multiply;
   }
 
   .gallery__thumb:hover {
-    border-color: var(--color-border-strong);
+    border-color: var(--stone-300);
   }
 
   .gallery__thumb[aria-current='true'] {

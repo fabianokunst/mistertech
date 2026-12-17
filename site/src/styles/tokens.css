@@ -32,6 +32,10 @@
   --ink-900: #141413;
   --ink-950: #0b0b0a;
 
+  /* ---------- Escala: pedra (fundo quente dos "palcos" de produto) ---------- */
+  --stone-100: #f2f1ee;
+  --stone-300: #dcdad5; /* linha fina sobre a pedra */
+
   /* ---------- Escala: estados ---------- */
   --green-50: #edf8f1;
   --green-600: #1d7a45;
@@ -50,6 +54,9 @@
 
   --color-surface: var(--ink-0);
   --color-surface-raised: var(--ink-0);
+  /* Cards sem borda: pedra sobre fundo branco; viram brancos dentro de .section--subtle. */
+  --color-surface-card: var(--stone-100);
+  --color-bg-stage: var(--stone-100);
 
   --color-text: var(--ink-900);
   --color-text-muted: var(--ink-600);
@@ -94,8 +101,9 @@
   --text-lg: 1.1875rem; /* 19 */
   --text-xl: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
   --text-2xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
-  --text-3xl: clamp(1.875rem, 1.5rem + 1.6vw, 2.75rem);
-  --text-4xl: clamp(2.25rem, 1.6rem + 2.8vw, 3.75rem);
+  --text-3xl: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  --text-4xl: clamp(2.5rem, 1.8rem + 3vw, 4.25rem);
+  --text-5xl: clamp(2.75rem, 1.8rem + 3.4vw, 4.5rem); /* título das páginas internas */
 
   --leading-tight: 1.08;
   --leading-snug: 1.25;
@@ -103,8 +111,9 @@
   --leading-relaxed: 1.7;
 
   --tracking-tight: -0.025em;
+  --tracking-tighter: -0.04em; /* títulos grandes */
   --tracking-normal: 0;
-  --tracking-wide: 0.08em;
+  --tracking-wide: 0.14em;
 
   --weight-regular: 400;
   --weight-medium: 500;
@@ -171,6 +180,7 @@
   --color-bg-muted: var(--ink-800);
   --color-surface: var(--ink-900);
   --color-surface-raised: var(--ink-800);
+  --color-surface-card: var(--ink-900);
 
   --color-text: var(--ink-0);
   --color-text-muted: #c9c8c4;

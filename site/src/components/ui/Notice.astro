@@ -1,5 +1,5 @@
 ---
-/** Aviso em destaque dentro do conteúdo. */
+/** Aviso em destaque dentro do conteúdo: quadro com linha fina e ícone em círculo. */
 import Icon from './Icon.astro';
 import type { IconName } from './icons';
 
@@ -21,7 +21,7 @@ const { variant = 'neutral', icon = defaults[variant], title, class: className }
 ---
 
 <aside class:list={['notice', `notice--${variant}`, className]}>
-  <Icon name={icon} size={22} class="notice__icon" />
+  <span class="notice__icon"><Icon name={icon} size={20} /></span>
   <div class="notice__body">
     {title && <p class="notice__title">{title}</p>}
     <div class="notice__content"><slot /></div>
@@ -31,55 +31,59 @@ const { variant = 'neutral', icon = defaults[variant], title, class: className }
 <style>
   .notice {
     display: flex;
-    gap: var(--space-3);
-    padding: var(--space-4) var(--space-5);
-    border-radius: var(--radius-md);
+    gap: var(--space-4);
+    padding: clamp(var(--space-5), 3vw, var(--space-8));
+    border-radius: var(--radius-lg);
     border: 1px solid var(--color-border);
-    background: var(--color-bg-subtle);
+    background: var(--ink-0);
     color: var(--color-text);
   }
 
-  .notice :global(.notice__icon) {
-    margin-top: 1px;
+  .notice__icon {
+    display: inline-grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--color-bg-stage);
+    color: var(--ink-950);
+  }
+
+  .notice__body {
+    display: grid;
+    gap: var(--space-2);
+    align-content: center;
   }
 
   .notice__title {
-    font-weight: var(--weight-bold);
-    margin-bottom: var(--space-1);
+    font-family: var(--font-display);
+    font-weight: var(--weight-medium);
+    font-size: 1.25rem;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
   }
 
   .notice__content {
     color: var(--color-text-muted);
+    line-height: 1.6;
   }
 
   .notice__content :global(a) {
     font-weight: var(--weight-bold);
   }
 
-  .notice--accent {
-    background: var(--yellow-50);
-    border-color: var(--yellow-300);
+  .notice--accent .notice__icon {
+    background: var(--yellow-500);
   }
 
-  .notice--accent :global(.notice__icon) {
-    color: var(--yellow-700);
-  }
-
-  .notice--info {
+  .notice--info .notice__icon {
     background: var(--color-info-bg);
-    border-color: transparent;
-  }
-
-  .notice--info :global(.notice__icon) {
     color: var(--color-info);
   }
 
-  .notice--success {
+  .notice--success .notice__icon {
     background: var(--color-success-bg);
-    border-color: transparent;
-  }
-
-  .notice--success :global(.notice__icon) {
     color: var(--color-success);
   }
 </style>

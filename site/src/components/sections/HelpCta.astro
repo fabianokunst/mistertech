@@ -27,13 +27,13 @@ const {
       {
         naPaginaDeDuvidas ? (
           <>
-            <Button href="/contato/" icon="mail" iconPosition="start">Fale com a gente</Button>
+            <Button href="/contato/" icon="arrow-right">Fale com a gente</Button>
             <Button href="/politica-de-trocas/" variant="outline">Trocas e garantia</Button>
           </>
         ) : (
           <>
-            <Button href="/suporte-e-trocas/" icon="help" iconPosition="start">Dúvidas frequentes</Button>
-            <Button href="/contato/" variant="outline" icon="mail" iconPosition="start">Fale com a gente</Button>
+            <Button href="/suporte-e-trocas/">Dúvidas frequentes</Button>
+            <Button href="/contato/" variant="outline">Fale com a gente</Button>
           </>
         )
       }
@@ -48,18 +48,6 @@ const {
     padding-block: clamp(var(--space-12), 6vw, var(--space-20));
   }
 
-  .help-cta::before {
-    content: '';
-    position: absolute;
-    left: -140px;
-    bottom: -200px;
-    width: 420px;
-    height: 420px;
-    border-radius: 50%;
-    border: 64px solid var(--yellow-500);
-    opacity: 0.14;
-  }
-
   .help-cta__inner {
     position: relative;
     display: grid;
@@ -69,7 +57,8 @@ const {
 
   .help-cta__text {
     display: grid;
-    gap: var(--space-3);
+    gap: var(--space-4);
+    max-width: 600px;
   }
 
   @media (min-width: 900px) {

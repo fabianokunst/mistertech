@@ -1,7 +1,6 @@
 ---
 /** Card de parceiro (loja) com logo, público e link externo. */
 import { Image } from 'astro:assets';
-import Badge from '../ui/Badge.astro';
 import Icon from '../ui/Icon.astro';
 import type { Loja } from '../../data/lojas';
 
@@ -18,7 +17,7 @@ const { loja, as: Tag = 'h3' } = Astro.props;
     <Image src={loja.logo} alt="" height={56} densities={[1, 2]} loading="lazy" />
   </div>
   <div class="store-card__body">
-    <Badge size="sm" icon={loja.publico === 'Para empresas' ? 'building' : 'user'}>{loja.publico}</Badge>
+    <p class="store-card__publico">{loja.publico}</p>
     <Tag class="store-card__title">
       <a href={loja.url} target="_blank" rel="noopener">
         {loja.nome}
@@ -34,25 +33,16 @@ const { loja, as: Tag = 'h3' } = Astro.props;
 </article>
 
 <style>
+  /* Pedra sobre fundo branco e branco dentro de .section--subtle; o logo fica num painel branco.
+     Em cards estreitos o logo vai por cima; nos largos, ao lado. */
   .store-card {
     position: relative;
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     height: 100%;
-    border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    background: var(--color-surface);
+    background: var(--color-surface-card);
     overflow: hidden;
-    transition:
-      transform var(--duration-base) var(--ease-out),
-      box-shadow var(--duration-base) var(--ease-out),
-      border-color var(--duration-base) var(--ease-out);
-  }
-
-  .store-card:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
-    border-color: var(--color-border-strong);
   }
 
   .store-card:focus-within {
@@ -60,30 +50,46 @@ const { loja, as: Tag = 'h3' } = Astro.props;
   }
 
   .store-card__logo {
+    flex: 1 1 200px;
     display: grid;
     place-items: center;
-    height: 120px;
-    background: #fff;
-    border-bottom: 1px solid var(--color-border);
+    min-height: 132px;
+    margin: var(--space-2);
+    border-radius: 14px;
+    background: var(--ink-0);
   }
 
   .store-card__logo :global(img) {
     max-height: 56px;
     width: auto;
     object-fit: contain;
+    transition: transform var(--duration-slow) var(--ease-out);
+  }
+
+  .store-card:hover .store-card__logo :global(img) {
+    transform: scale(1.05);
   }
 
   .store-card__body {
+    flex: 1 1 220px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    flex: 1;
     gap: var(--space-2);
-    padding: var(--space-5);
+    padding: var(--space-4) var(--space-6) var(--space-6);
+  }
+
+  .store-card__publico {
+    font-size: var(--text-xs);
+    font-weight: var(--weight-bold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-text-subtle);
   }
 
   .store-card__title {
-    font-size: var(--text-xl);
+    font-size: 1.3125rem;
+    letter-spacing: -0.02em;
   }
 
   .store-card__title a {
@@ -103,7 +109,8 @@ const { loja, as: Tag = 'h3' } = Astro.props;
   }
 
   .store-card__text {
-    font-size: var(--text-sm);
+    font-size: 0.9375rem;
+    line-height: 1.55;
     color: var(--color-text-muted);
   }
 

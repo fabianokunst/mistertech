@@ -17,7 +17,6 @@ const assuntos = ['Dúvida sobre um produto', 'Troca ou garantia', 'Pedido feito
 >
   <PageHeader
     title="Fale com a gente"
-    icon="message-circle"
     lead="Será um prazer atender você. Escreva para a nossa equipe e responderemos o quanto antes."
     breadcrumbs={[{ label: 'Contato' }]}
   />
@@ -48,7 +47,7 @@ const assuntos = ['Dúvida sobre um produto', 'Troca ou garantia', 'Pedido feito
             </dl>
           </div>
         </div>
-        <div class="info-card info-card--muted">
+        <div class="info-card">
           <span class="info-card__icon"><Icon name="help" size={22} /></span>
           <div>
             <h2 class="info-card__title">Antes de escrever</h2>
@@ -184,28 +183,26 @@ const assuntos = ['Dúvida sobre um produto', 'Troca ou garantia', 'Pedido feito
 
   @media (min-width: 1024px) {
     .contact {
-      grid-template-columns: 380px 1fr;
-      gap: var(--space-12);
+      grid-template-columns: 360px 1fr;
+      gap: var(--space-16);
       align-items: start;
     }
   }
 
   .contact__info {
     display: grid;
-    gap: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
   }
 
   .info-card {
     display: flex;
     gap: var(--space-4);
-    padding: var(--space-5);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    background: var(--color-surface);
+    padding: var(--space-6) 0;
+    border-top: 1px solid var(--color-border);
   }
 
-  .info-card--muted {
-    background: var(--color-bg-subtle);
+  .info-card > div {
+    flex: 1;
   }
 
   .info-card__icon {
@@ -214,19 +211,21 @@ const assuntos = ['Dúvida sobre um produto', 'Troca ou garantia', 'Pedido feito
     width: 44px;
     height: 44px;
     flex-shrink: 0;
-    border-radius: var(--radius-md);
-    background: var(--yellow-500);
+    border-radius: 50%;
+    background: var(--color-bg-stage);
     color: var(--ink-950);
   }
 
   .info-card__title {
-    font-size: var(--text-lg);
-    margin-bottom: var(--space-1);
+    font-size: 1.1875rem;
+    letter-spacing: -0.015em;
+    margin-bottom: var(--space-2);
   }
 
   .info-card p {
     color: var(--color-text-muted);
-    font-size: var(--text-sm);
+    font-size: 0.9375rem;
+    line-height: 1.6;
   }
 
   .info-card__link {
@@ -237,7 +236,7 @@ const assuntos = ['Dúvida sobre um produto', 'Troca ou garantia', 'Pedido feito
   .hours {
     display: grid;
     gap: var(--space-1);
-    font-size: var(--text-sm);
+    font-size: 0.9375rem;
   }
 
   .hours div {
@@ -256,14 +255,13 @@ const assuntos = ['Dúvida sobre um produto', 'Troca ou garantia', 'Pedido feito
 
   .form-card {
     padding: clamp(var(--space-6), 4vw, var(--space-10));
-    border: 1px solid var(--color-border);
     border-radius: var(--radius-xl);
-    background: var(--color-surface);
-    box-shadow: var(--shadow-md);
+    background: var(--color-bg-stage);
   }
 
   .form-card__title {
-    font-size: var(--text-2xl);
+    font-size: 1.75rem;
+    letter-spacing: -0.025em;
     margin-bottom: var(--space-6);
   }
 

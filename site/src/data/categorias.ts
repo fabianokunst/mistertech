@@ -6,7 +6,7 @@ export interface Categoria {
   descricao: string;
   titulo: string; // <title> da página
   icone: IconName;
-  /** Produto cuja primeira foto representa a categoria. */
+  /** Produto cuja primeira foto representa a categoria (de preferência um que não esteja nos destaques da home). */
   capa: string;
 }
 
@@ -18,7 +18,7 @@ export const categorias: Categoria[] = [
       'Cabos de 1,5 m com revestimento trançado para carregar e transferir dados. Versões Lightning com certificação MFi da Apple.',
     titulo: 'Cabos USB-C e Lightning',
     icone: 'cable',
-    capa: 'cabo-usb-c-para-lightning',
+    capa: 'cabo-usb-c-para-usb-c',
   },
   {
     slug: 'carregadores',
@@ -27,7 +27,7 @@ export const categorias: Categoria[] = [
       'Carregamento rápido em casa e no carro, com Power Delivery e Quick Charge. Todos homologados pela Anatel.',
     titulo: 'Carregadores de parede e veicular',
     icone: 'plug-zap',
-    capa: 'carregador-mistertech',
+    capa: 'carregador-veicular',
   },
   {
     slug: 'kit-de-viagem',
@@ -36,7 +36,7 @@ export const categorias: Categoria[] = [
       'Carregador de 30 W e cabo em um estojo rígido: tudo o que você precisa para carregar o celular fora de casa.',
     titulo: 'Kits de viagem',
     icone: 'luggage',
-    capa: 'kit-de-viagem-lightning',
+    capa: 'kit-viagem-usb-c-mistertech',
   },
   {
     slug: 'perifericos',
@@ -45,7 +45,7 @@ export const categorias: Categoria[] = [
       'Mouse e teclado com fio, confortáveis e silenciosos para trabalhar, estudar e jogar.',
     titulo: 'Mouse e teclado',
     icone: 'mouse',
-    capa: 'mouse-com-fio-mistertech',
+    capa: 'teclado-com-fio',
   },
 ];
 

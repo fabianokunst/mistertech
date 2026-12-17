@@ -1,5 +1,5 @@
 ---
-/** Item de vantagem/benefício: ícone em bloco amarelo + título + texto. */
+/** Item de vantagem/benefício: linha fina no topo, ícone de traço, título e texto. */
 import Icon from './Icon.astro';
 import type { IconName } from './icons';
 
@@ -14,7 +14,7 @@ const { icon, title, as: Tag = 'h3', layout = 'stacked' } = Astro.props;
 ---
 
 <div class:list={['feature', `feature--${layout}`]}>
-  <span class="feature__icon"><Icon name={icon} size={24} /></span>
+  <Icon name={icon} size={24} class="feature__icon" />
   <div class="feature__body">
     <Tag class="feature__title">{title}</Tag>
     {
@@ -30,31 +30,30 @@ const { icon, title, as: Tag = 'h3', layout = 'stacked' } = Astro.props;
 <style>
   .feature {
     display: flex;
-    gap: var(--space-4);
+    gap: var(--space-5);
+    height: 100%;
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border);
   }
 
   .feature--stacked {
     flex-direction: column;
   }
 
-  .feature__icon {
-    display: inline-grid;
-    place-items: center;
-    width: 52px;
-    height: 52px;
+  .feature :global(.feature__icon) {
     flex-shrink: 0;
-    border-radius: var(--radius-md);
-    background: var(--yellow-500);
-    color: var(--ink-950);
+    color: var(--color-text);
   }
 
   .feature__title {
-    font-size: var(--text-lg);
-    line-height: var(--leading-snug);
+    font-size: 1.25rem;
+    line-height: 1.2;
   }
 
   .feature__text {
-    margin-top: var(--space-2);
+    margin-top: var(--space-3);
+    font-size: 0.9375rem;
+    line-height: 1.6;
     color: var(--color-text-muted);
   }
 </style>

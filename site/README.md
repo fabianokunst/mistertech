@@ -53,6 +53,7 @@ O texto abaixo do `---` é a descrição em Markdown. O build valida os campos e
 ## Design system
 
 - Componentes usam só tokens **semânticos** (`--color-text`, `--color-accent`...). Dentro de `.theme-dark` (seções pretas) ou `.theme-accent` (seções amarelas) os mesmos componentes se adaptam sozinhos.
+- Linha visual: cabeçalho e rodapé pretos, fundo **pedra** (`--stone-100`, #F2F1EE) nas aberturas e nos "palcos" de produto, cards sem borda e linhas finas. `.section--subtle` é a seção em pedra; dentro dela os cards (`--color-surface-card`) ficam brancos. Fotos com fundo branco usam `mix-blend-mode: multiply` para se fundir à pedra. Ações secundárias são links de texto (`.link-arrow`), não botões.
 - Amarelo `--yellow-500` (#FDC300) é para fundos, botões e ícones. Para **texto** amarelo sobre fundo claro use `--color-text-accent`, por causa do contraste.
 - Tipografia: **Geometria** nos títulos (fonte licenciada, em `src/assets/fonts/geometria/`; se faltar, o site usa **Outfit**) e **Lato** nos textos.
 - Ícones: [Lucide](https://lucide.dev). Para adicionar um, importe em `src/components/ui/icons.ts`.
